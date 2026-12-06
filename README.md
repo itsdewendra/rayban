@@ -1,44 +1,63 @@
-# 🚀 Modern Web Design Landing Page: Ray-Ban
-[![Visit the Site](https://img.shields.io/badge/Visit%20the%20Site-Here-brightgreen)](https://devendrasuryavanshi.github.io/rayban/)
+# Modern Web Design Landing Page: Ray-Ban
 
-Welcome to the **Modern Web Design Landing Page: Ray-Ban** project. This dynamic landing page showcases a visually captivating design, created using a combination of HTML, CSS, and JavaScript. Whether you're seeking inspiration for your own web design project or you're curious about web design capabilities, this page offers a striking example.
+A dynamic, interactive Ray-Ban editorial landing page featuring full-viewport Shery.js WebGL/gooey image transitions, synchronized GSAP typography reveals, and responsive modern CSS layout.
+
+- **Live Deployment**: [https://itsdewendra.github.io/rayban/](https://itsdewendra.github.io/rayban/)
+- **Repository**: [https://github.com/itsdewendra/rayban](https://github.com/itsdewendra/rayban)
 
 ## Table of Contents
 
-- [📜 Description](#description)
-- [🖼️ Preview](#preview)
-- [🛠️ Technologies Used](#technologies-used)
+- [Overview](#overview)
+- [Features](#features)
+- [Preview](#preview)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Local Preview](#local-preview)
 
-## 📜 Description
+## Overview
 
-The Modern Web Design Landing Page is an exceptional representation of modern web design practices. Here's a glimpse of what it includes:
+This static showcase demonstrates interactive WebGL shader distortion and multi-line headline choreography on a full-bleed product hero screen. Clicking anywhere on the background canvas cycles both the distorted full-screen imagery and the stacked display headlines.
 
-- **Full-Width Background:** A captivating background image that fills the entire viewport, setting the stage for an engaging experience.
+## Features
 
-- **Navigation Bar:** A sleek navigation bar with links to "Products," "About," "LUXE," and "Pricing."
+- **Full-Viewport Gooey Image Transitions**: Five high-resolution hero photographs (`assets/IMG_7564.JPG` through `assets/IMG_7568.JPG`) animated via `Shery.imageEffect` with interactive mouse and click distortions.
+- **Synchronized GSAP Headline Cycling**: Three-tier display typography stacks animated smoothly with `Expo.easeInOut` easing on click.
+- **Navigation Overlay**: Top header containing the Ray-Ban brand logo (`assets/raybanlogo.png`) and links (`Products`, `About`, `LUXE`, `Pricing`).
+- **Editorial Right Panel**: Complementary copy block paired with Montserrat Alternates typography.
 
-- **Hero Section:** A visually striking hero section with eye-catching text animations, encouraging users to "Explore Now."
+## Preview
 
-- **Informative Right Panel:** On the right side of the hero section, you'll find a balance of text content and a background image, conveying essential information with style.
+![Landing Page Preview](./assets/preview.png)
 
-- **Stylish Typography:** The page is adorned with the "Montserrat Alternates" font, making for an elegant and modern look.
+## Technology Stack
 
-- **JavaScript Effects:** The landing page incorporates JavaScript effects, including image effects and captivating text animations.
+| Layer | Technologies |
+| :--- | :--- |
+| Markup and Styling | HTML5, CSS3 (`Montserrat Alternates` via Google Fonts) |
+| Animation and 3D Effects | GSAP (`v3.12.2`), ScrollTrigger (`v3.12.2`), Three.js (`v0.155.0`), Shery.js, ControlKit |
+| Scripting | Vanilla JavaScript (`script.js`) |
 
-## 🖼️ Preview
+## Project Structure
 
-![Landing Page Preview](/assets/preview.png)
+```text
+rayban/
+|-- index.html          # Landing page markup and CDN script imports
+|-- style.css           # Full-screen hero positioning and typography styles
+|-- script.js           # Shery.js gooey shader config and GSAP text-cycle logic
+`-- assets/
+    |-- IMG_7564.JPG    # Hero slide 1
+    |-- IMG_7565.JPG    # Hero slide 2
+    |-- IMG_7566.JPG    # Hero slide 3
+    |-- IMG_7567.JPG    # Hero slide 4
+    |-- IMG_7568.JPG    # Hero slide 5
+    |-- preview.png     # Landing page screenshot
+    `-- raybanlogo.png  # Brand logo asset
+```
 
-Take a moment to preview the landing page in the screenshot above.
+## Local Preview
 
-## 🛠️ Technologies Used
-
-The project leverages a mix of technologies and libraries to achieve its impressive design:
-
-- HTML
-- CSS
-- JavaScript
-- [GSAP](https://greensock.com/gsap/) for animations.
-- [Three.js](https://threejs.org/) for 3D effects.
-- [ControlKit](https://github.com/automat/controlkit.js) for the debug panel.
-- [Shery.js](https://sheryjs.github.io/) for image effects.
+```bash
+git clone https://github.com/itsdewendra/rayban.git
+cd rayban
+npx serve .
+```
